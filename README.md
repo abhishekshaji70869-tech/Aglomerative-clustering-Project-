@@ -1,4 +1,4 @@
-[Uploading repository_readme.md…]()
+
 # Hierarchical Clustering on Video Game Data
 
 An exploratory machine learning notebook demonstrating **Hierarchical Clustering** in Python using video game critic ratings and global sales data.
